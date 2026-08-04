@@ -18,7 +18,7 @@ app.include_router(tasks.router)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # abhi testing ke liye sab allow, baad mein specific karenge
+    # allow_origins=["*"],  
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
